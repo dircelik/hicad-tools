@@ -1,0 +1,15 @@
+HRB::NAME="Selection Tools"::CMD="0:RIBBONLEER"
+::PANEL="Selection"::IKEY="CUSTOM_GEOMETRIC_EQUALS_A"
+  ::IKEY="CUSTOM_GEOMETRIC_EQUALS_A"::ISIZE="L"::TTXT="Select Geometric Equals"::RBUTTON="Select Geometric Equals"::CMD="Script.Py.SelectGeometricEquals"::KEY="0x40000004-1x1"
+
+::PANEL="Stud Holes"::IKEY="CUSTOM_STUD_HOLES_A"
+  ::IKEY="CUSTOM_STUD_HOLES_A"::ISIZE="L"::TTXT="Stud Holes"::RBUTTON="Stud Holes"::CMD="Script.Py.StudHoles"::KEY="0x40000004-1x1"
+
+
+::PANEL="Single-part Models"::IKEY="CUSTOM_OPEN_SEPARATE_DRAWING_A"
+  ::IKEY="CUSTOM_OPEN_SEPARATE_DRAWING_A"::ISIZE="L"::TTXT="Open Seperate Drawing"::RBUTTON="Open Seperate Drawing"::CMD="Script.Py.OpenSinglepart"::KEY="0x40000004-1x1"
+
+
+
+::PANEL="Attributes"::IKEY="CUSTOM_BULK_ATTRIBUTE_EDITOR_A"
+  ::IKEY="CUSTOM_BULK_ATTRIBUTE_EDITOR_A"::ISIZE="L"::TTXT="Bulk Attribute Editor"::RBUTTON="Bulk Attribute Editor"::CMD="Script.Py.BulkAttributeEditor"::KEY="0x40000004-1x1"
