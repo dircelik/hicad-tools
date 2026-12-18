@@ -13,7 +13,7 @@ The existing **Open Seperate Drawing** button spelling is retained for compatibi
 
 ## Getting started
 
-1. Read [Installation](docs/INSTALL.md), or [Türkçe kurulum](docs/INSTALL.tr.md).
+1. Choose your Windows installation guide: [English](docs/INSTALL.md) · [Deutsch](docs/INSTALL.de.md).
 2. Build against your installed HiCAD API with `build.ps1`.
 3. Close HiCAD and run `install.ps1` to install the four commands and ribbon. Existing files are backed up first.
 4. Restart HiCAD and use **Selection Tools**.

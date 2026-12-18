@@ -1,5 +1,7 @@
 # Installation on Windows
 
+English · [Deutsch](INSTALL.de.md)
+
 ## Requirements
 
 - HiCAD 2026, started at least once for the installing Windows user.
