@@ -1,0 +1,17 @@
+/dist/
+/Backups/
+/test-output/
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.log
+*.SZA
+*.sza
+*.csv
+settings.xml
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
